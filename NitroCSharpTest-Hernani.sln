@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NitroCSharpTest-Hernani", "NitroCSharpTest-Hernani\NitroCSharpTest-Hernani.csproj", "{EF50EEDB-E6FB-460E-B350-B4E351C6192B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NitroCSharpTest.Core", "NitroCSharpTest.Core\NitroCSharpTest.Core.csproj", "{F2B8040F-A0EF-4154-AFCD-8C60023681D5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NitroCSharpTest.Tests", "NitroCSharpTest.Tests\NitroCSharpTest.Tests.csproj", "{9F2B47ED-D2E2-464D-B699-D9B5833D0BF7}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{EF50EEDB-E6FB-460E-B350-B4E351C6192B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EF50EEDB-E6FB-460E-B350-B4E351C6192B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EF50EEDB-E6FB-460E-B350-B4E351C6192B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EF50EEDB-E6FB-460E-B350-B4E351C6192B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F2B8040F-A0EF-4154-AFCD-8C60023681D5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F2B8040F-A0EF-4154-AFCD-8C60023681D5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F2B8040F-A0EF-4154-AFCD-8C60023681D5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F2B8040F-A0EF-4154-AFCD-8C60023681D5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9F2B47ED-D2E2-464D-B699-D9B5833D0BF7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9F2B47ED-D2E2-464D-B699-D9B5833D0BF7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9F2B47ED-D2E2-464D-B699-D9B5833D0BF7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9F2B47ED-D2E2-464D-B699-D9B5833D0BF7}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
